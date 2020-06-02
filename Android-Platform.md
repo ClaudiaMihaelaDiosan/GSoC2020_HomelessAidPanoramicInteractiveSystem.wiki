@@ -25,20 +25,21 @@ As you can see, Android has a stack-type architecture, in which the components a
 
 * _**Hardware Abstraction Layer (HAL):**_ Provides standard interfaces that expose the capabilities of the device to the higher-level Java API framework. It consists of several library modules and each of these implements an interface for a specific type of hardware component, such as the camera module or bluetooth. When an API framework makes a call to access device hardware, the Android system loads the library module for the hardware component in question.
 
-* _**Android Runtime: **_For devices running Android 5.0 (API level 21) or later, each app runs its own processes with its own instances of the Android Runtime (ART). ART is written to run multiple virtual machines on low memory devices running DEX files, a byte-code format specially designed for Android and optimized to take up minimal memory space. Create toolchains, like Jack, and compile Java sources into DEX bytecode that can be run on the Android platform.
+* _**Android Runtime:**_ For devices running Android 5.0 (API level 21) or later, each app runs its own processes with its own instances of the Android Runtime (ART). ART is written to run multiple virtual machines on low memory devices running DEX files, a byte-code format specially designed for Android and optimized to take up minimal memory space. Create toolchains, like Jack, and compile Java sources into DEX bytecode that can be run on the Android platform.
 
 * _**Native C / C ++ Libraries:**_ Many core components and services of the Android system, such as ART and HAL, are based on native code that requires native libraries written in C and C ++. The Android platform provides APIs for the Java framework to expose the functionality of some of these native libraries to apps.
 
 * _**Java API framework:**_ The entire set of Android OS functions is available through APIs written in the Java language. These APIs are the foundation you need to create Android apps by simplifying the reuse of central and modular system components and services, such as the following:
- * A rich and extensible view system that you can use to compile the UI of an app; lists, grids, text boxes, buttons, and even an embeddable web browser are included.
 
- ** A resource manager that gives you access to codeless resources, such as localized strings, graphics, and design files.
+1. A rich and extensible view system that you can use to compile the UI of an app; lists, grids, text boxes, buttons, and even an embeddable web browser are included.
 
- ** A notification manager that allows all apps to display custom alerts in the status bar.
+2. A resource manager that gives you access to codeless resources, such as localized strings, graphics, and design files.
 
- ** An activity manager that manages the life cycle of apps and provides a common backlinks stack.
+3. A notification manager that allows all apps to display custom alerts in the status bar.
 
- ** Content providers that allow apps to access data from other apps, such as the Contacts app, or share their own data.
+4. An activity manager that manages the life cycle of apps and provides a common backlinks stack.
+
+5. Content providers that allow apps to access data from other apps, such as the Contacts app, or share their own data.
 
 
 ***
