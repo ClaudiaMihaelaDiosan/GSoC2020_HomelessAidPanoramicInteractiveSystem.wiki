@@ -13,6 +13,5 @@ The Android SDK (Software Development Kit) provides all the tools needed to deve
 ***
 Android is a Linux-based open source software stack created for a wide variety of devices and form factors. The following diagram shows the main components of the Android platform.Next you can view the Android software stack.
 
-![](https://ibb.co/WKYH4cH)
 
 
